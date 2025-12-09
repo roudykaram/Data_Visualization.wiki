@@ -1,16 +1,17 @@
-Titre : Visualiser les patterns d’usage et de bien-être associés aux réseaux sociaux
-1. Quel est le problème abordé / à quel besoin répondez-vous ?
+* Titre : Visualiser les patterns d’usage et de bien-être associés aux réseaux sociaux
+** 1. Quel est le problème abordé / à quel besoin répondez-vous ?
 L’usage des réseaux sociaux est souvent présenté comme potentiellement impactant pour la santé mentale, mais la majorité des analyses se limite à des comparaisons globales ou à des conclusions causales simplistes. Notre objectif n’est pas d’expliquer “les réseaux sociaux causent l’anxiété”, mais d’explorer comment les patterns d’usage (intensité, temporalité, plateforme préférée) coïncident avec des variations du bien-être émotionnel (stress, anxiété, qualité du sommeil).
 Nous cherchons à offrir une visualisation nuancée, permettant d’identifier :
 des séquences temporelles usage → anxiété → re-usage,
 des profils d’usage sain / usage à risque,
 et des différences de distributions entre plateformes (TikTok, Instagram, X).
 Le besoin auquel nous répondons : permettre aux utilisateurs, chercheurs ou éducateurs de comprendre les dynamiques et patterns, sans tomber dans la causalité directe, afin d’informer la prévention et la prise de conscience autour des usages numériques.
-2. À qui s’adresse la visualisation ? Quelles tâches seront effectuées ?
-Public cible
+** 2. À qui s’adresse la visualisation ? Quelles tâches seront effectuées ?
+*** Public cible
 Jeunes adultes et étudiants
 Professionnels de la prévention numérique
 Chercheurs ou enseignants étudiant les comportements numériques
 Utilisateurs curieux de comprendre leur propre usage
 Tâches que le projet permettra d’effectuer
 Tâche 1 — Identifier des patterns temporels d’usage et d’anxiété
+
