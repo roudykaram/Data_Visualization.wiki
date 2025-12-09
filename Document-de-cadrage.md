@@ -1,4 +1,4 @@
-# Visualiser les patterns d'usage et de bien-être associés aux réseaux sociaux
+![alt](url)# Visualiser les patterns d'usage et de bien-être associés aux réseaux sociaux
 
 ## 1. Quel est le problème abordé / à quel besoin répondez-vous ?
 
@@ -181,3 +181,7 @@ https://www.pewresearch.org/internet/2022/11/16/connection-creativity-and-drama-
 - Semaine intense avant la soutenance de janvier
 
 ## 6. Inclusion des esquisses finales
+![photo1](https://github.com/user-attachments/assets/01432ce5-8451-4dcc-a58b-9204e1822147)
+![photo3](https://github.com/user-attachments/assets/c68b0f9e-1d2b-46f1-bbf1-9bbeeea60610)
+![photo2](https://github.com/user-attachments/assets/014716ef-384e-4230-81cc-9d3602296b73)
+
