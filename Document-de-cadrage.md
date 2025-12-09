@@ -1,4 +1,4 @@
-![alt](url)# Visualiser les patterns d'usage et de bien-être associés aux réseaux sociaux
+# Visualiser les patterns d'usage et de bien-être associés aux réseaux sociaux
 
 ## 1. Quel est le problème abordé / à quel besoin répondez-vous ?
 
